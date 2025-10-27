@@ -1,0 +1,20 @@
+#footer i {
+    /* margin-top: 20vw; */
+    /* padding: 1vw ; */
+    /* border:4px solid; */
+    font-size: 1.2vw;
+    padding-left: 2vw;
+    padding-top: 2vw;
+
+
+
+}
+
+
+#mainfoot {
+    /* position: relative; */
+    border: 1px solid bisque;
+    height: auto;
+    padding-bottom: 3vh;
+    padding-top: 2vh;
+}
